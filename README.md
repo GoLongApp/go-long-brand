@@ -1,2 +1,6 @@
 # go-long-brand
-🗺️ Official Branding kit for Go Long 
+
+Brand assets and guidelines.
+
+## Contents
+- Logos, colors, typography 
